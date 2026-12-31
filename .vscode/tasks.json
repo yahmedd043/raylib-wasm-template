@@ -8,12 +8,14 @@
             "args": [
                 "main.cpp",
                 "-o", "index.html",
-                "-Os", "-Wall",
-                "/emsdk/upstream/emscripten/cache/sysroot/lib/libraylib.a",
+                "-Os", 
+                "-Wall",
                 "-I/emsdk/upstream/emscripten/cache/sysroot/include",
                 "-L/emsdk/upstream/emscripten/cache/sysroot/lib",
+                "-lraylib",
                 "-s", "USE_GLFW=3",
                 "-s", "ASYNCIFY",
+                "-s", "ALLOW_MEMORY_GROWTH=1",
                 "--shell-file", "/raylib/src/minshell.html",
                 "-DPLATFORM_WEB"
             ],
