@@ -1,5 +1,13 @@
 {
-    "extensions": [
-        "ms-vscode.cpptools"
-    ]
+    "image": "emscripten/emsdk:latest",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-vscode.cpptools"
+            ],
+            "settings": {
+                "chat.disableAIFeatures": true
+            }
+        }
+    }
 }
