@@ -9,6 +9,10 @@
                 "ms-vscode.cpptools-extension-pack"
             ],
             "settings": {
+                "C_cpp.default_includePath": [
+                    "${workspaceFolder}/**",
+                    "/emsdk/upstream/emscripten/cache/sysroot/include/"
+                ],
                 "chat.disableAIFeatures": true
             }
         }

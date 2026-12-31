@@ -1,6 +1,6 @@
 FROM emscripten/emsdk:latest
 
-# Compiles Raylib for WebAssembly
+# Compile Raylib for WebAssembly
 
 WORKDIR /tmp
 
