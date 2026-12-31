@@ -2,7 +2,7 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "Build Raylib Wasm",
+            "label": "Compile Raylib to WebAssembly",
             "type": "shell",
             "command": "em++",
             "args": [
