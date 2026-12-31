@@ -1,10 +1,12 @@
 {
-    "image": "emscripten/emsdk:latest",
-    "postCreateCommand": "git config --global --add safe.directory /workspaces/git config --global --add safe.directory /workspaces/raylib-wasm-template",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "postCreateCommand": "git config --global --add safe.directory ${containerWorkspaceFolder}",
     "customizations": {
         "vscode": {
             "extensions": [
-                "ms-vscode.cpptools"
+                "ms-vscode.cpptools-extension-pack"
             ],
             "settings": {
                 "chat.disableAIFeatures": true
