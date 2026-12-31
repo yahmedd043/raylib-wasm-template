@@ -11,7 +11,7 @@
                 "index.html",
                 "-Os",
                 "-Wall",
-                "./emsdk/upstream/emscripten/cache/sysroot/lib/libraylib.a",
+                "/emsdk/upstream/emscripten/cache/sysroot/lib/libraylib.a",
                 "-I.",
                 "-I/emsdk/upstream/emscripten/cache/sysroot/include/raylib.h",
                 "-L.",
