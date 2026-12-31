@@ -9,7 +9,7 @@
                 "main.cpp",
                 "-o", "index.html",
                 "-Os", "-Wall",
-                "./emsdk/upstream/emscripten/cache/sysroot/lib/libraylib.a",
+                "/emsdk/upstream/emscripten/cache/sysroot/lib/libraylib.a",
                 "-I/emsdk/upstream/emscripten/cache/sysroot/include",
                 "-L/emsdk/upstream/emscripten/cache/sysroot/lib",
                 "-s", "USE_GLFW=3",
