@@ -7,10 +7,7 @@
         "vscode": {
             "extensions": [
                 "ms-vscode.cpptools-extension-pack"
-            ],
-            "settings": {
-                "chat.disableAIFeatures": true
-            }
+            ]
         }
     }
 }
