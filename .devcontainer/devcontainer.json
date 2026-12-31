@@ -1,7 +1,6 @@
 {
-    "build": {
-        "dockerfile": "Dockerfile"
-    },
+    "image": "emscripten/emsdk:latest",
+    "postCreateCommand": "git config --global --add safe.directory /workspaces/git config --global --add safe.directory /workspaces/raylib-wasm-template",
     "customizations": {
         "vscode": {
             "extensions": [
