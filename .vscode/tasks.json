@@ -24,5 +24,13 @@
                 "-DPLATFORM_WEB"
             ]
         }
-    ]
+    ],
+    "options": {
+        "cwd": "${workspaceFolder}"
+    },
+    "group": {
+        "kind": "build",
+        "isDefault": true
+    },
+    "problemMatcher": ["$gcc"]
 }
