@@ -23,15 +23,15 @@
                 "--shell-file",
                 "/raylib/src/minshell.html",
                 "-DPLATFORM_WEB"
-            ]
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
         }
-    ],
-    "options": {
-        "cwd": "${workspaceFolder}"
-    },
-    "group": {
-        "kind": "build",
-        "isDefault": true
-    },
-    "problemMatcher": ["$gcc"]
+    ]
 }
