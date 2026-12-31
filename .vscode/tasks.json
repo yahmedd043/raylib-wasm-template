@@ -1,0 +1,28 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Raylib Wasm",
+            "type": "shell",
+            "command": "em++",
+            "args": [
+                "main.cpp",
+                "-o", "index.html",
+                "-Os",
+                "-Wall",
+                "./emsdk/upstream/emscripten/cache/sysroot/lib/libraylib.a",
+                "-I.",
+                "-I/emsdk/upstream/emscripten/cache/sysroot/include/raylib.h",
+                "-L.",
+                "-L/emsdk/upstream/emscripten/cache/sysroot/lib/libraylib.a",
+                "-s",
+                "USE_GLFW=3",
+                "-s",
+                "ASYNCIFY",
+                "--shell-file",
+                "/raylib/src/minshell.html",
+                "-DPLATFORM_WEB"
+            ]
+        }
+    ]
+}
