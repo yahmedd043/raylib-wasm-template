@@ -1,10 +1,9 @@
 {
-    "image": "emscripten/emsdk:latest",
+    "features": {
+        "ghcr.io/ebaskoro/devcontainer-features/emscripten:1": {}
+    },
     "customizations": {
         "vscode": {
-            "extensions": [
-                "ms-vscode.cpptools"
-            ],
             "settings": {
                 "chat.disableAIFeatures": true
             }
